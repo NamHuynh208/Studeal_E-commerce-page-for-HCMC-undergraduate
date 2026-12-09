@@ -217,13 +217,13 @@
 <!-- ================= THÔNG BÁO ================= -->
 <div id="marketToastStack" class="pointer-events-none fixed bottom-4 left-1/2 z-[130] flex w-[min(92vw,400px)] -translate-x-1/2 flex-col gap-2" aria-live="polite" aria-atomic="false"></div>
 
-<!-- ================= CÔNG CỤ DEMO THUYẾT TRÌNH (thu gọn mặc định) ================= -->
+<!-- ================= CÔNG CỤ DEMO THUYẾT TRÌNH (mở sẵn, bấm tiêu đề để thu gọn) ================= -->
 <aside id="marketDemoToolbar" class="glass fixed bottom-4 left-4 z-[80] max-w-[calc(100vw-2rem)] rounded-3xl border border-slate-200 p-1.5 shadow-lg" aria-label="Công cụ demo thuyết trình">
   <button type="button" data-market-action="toggle-demo-toolbar" class="flex h-9 w-full items-center justify-between gap-3 rounded-full px-3 text-left">
     <span class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700"><i class="fa-solid fa-person-chalkboard text-sky-600" aria-hidden="true"></i>Demo</span>
-    <i id="marketDemoChevron" class="fa-solid fa-chevron-up rotate-180 text-xs text-slate-400 transition-transform" aria-hidden="true"></i>
+    <i id="marketDemoChevron" class="fa-solid fa-chevron-up text-xs text-slate-400 transition-transform" aria-hidden="true"></i>
   </button>
-  <div id="marketDemoActions" class="mt-1 hidden gap-1 p-1">
+  <div id="marketDemoActions" class="mt-1 gap-1 p-1">
     <button type="button" data-market-action="demo-switch" data-email="nguyenvana@gmail.com" class="flex h-10 w-full items-center gap-2 rounded-full bg-sky-50 px-4 text-xs font-semibold text-sky-800 transition hover:bg-sky-100"><i class="fa-solid fa-bag-shopping w-4 text-center" aria-hidden="true"></i>Nguyễn Văn A · Người mua</button>
     <button type="button" data-market-action="demo-switch" data-email="xxxxxxxxxx@student.hcmus.edu.vn" class="mt-1 flex h-10 w-full items-center gap-2 rounded-full bg-emerald-50 px-4 text-xs font-semibold text-emerald-800 transition hover:bg-emerald-100"><i class="fa-solid fa-graduation-cap w-4 text-center" aria-hidden="true"></i>Trần Thị B · Người bán KHTN</button>
     <button type="button" data-market-action="demo-switch" data-email="xxxxxxxx@gm.uit.edu.vn" class="mt-1 flex h-10 w-full items-center gap-2 rounded-full bg-indigo-50 px-4 text-xs font-semibold text-indigo-800 transition hover:bg-indigo-100"><i class="fa-solid fa-graduation-cap w-4 text-center" aria-hidden="true"></i>Lê Văn C · Người bán UIT</button>

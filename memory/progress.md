@@ -13,6 +13,7 @@
 - [x] Trang chi tiết sản phẩm + link chia sẻ `#sp-<id>`, sắp xếp + lọc giá, lưu tin, dải Bạn vừa xem
 - [x] Sửa: ảnh sản phẩm lỗi không đổi sang ảnh dự phòng, chữ quá nhỏ, nội dung bé trên màn rất rộng, bảng Demo đè nút lên đầu trang
 - [x] Poster A1 `poster/poster.pdf` (còn chờ điền 5 thành viên)
+- [x] Poster Canva DAHa0tLmL8s đã sửa (2026-12-05): dòng dưới tên vẫn là "Chợ đồ cũ giữa sinh viên TP.HCM" (slogan "Đồ cũ, giá trị mới." đã thử rồi bỏ), khối "Vấn đề của sinh viên", sứ mệnh "an toàn và nhanh chóng", chữ to hơn, phần AI chuyển lên cột phải, Thành viên nhóm xuống hàng cuối; soát lại: sửa chữ rơi dòng ("xế", "nhãn"), lề mô tả bước 1 và 4; thêm 4 ảnh chụp web thật (OTP, chợ, đang giữ tiền, nút Đã nhận hàng) vào mục 4 bước, ghép bằng scratchpad compose.py; bảng so sánh thêm hàng "Tư vấn" (Trợ lý AI tư vấn 24/7); ảnh chụp khung trợ lý AI (scratchpad chat.mjs + chatcard.py) bên phải mục "Nhóm đã dùng AI" (ảnh 322x487, chữ cột trái 34/27, ghi chú 2 dòng); bảng so sánh chữ 32, kéo dài khối xanh hàng cuối; mục 4 bước: tiêu đề đẩy lên 1515, ảnh 466x246 từ top 1622 (compose.py H=738, bước 2 còn 2 sản phẩm, bước 3 thêm nhãn "Đơn escrow đã tạo"), 4 thanh màu mới ở top 1607 che thanh cũ trong ảnh nền; Thành viên nhóm dời xuống (vạch ngang 2699), 3 cột giãn tới ~2650, ảnh chatbot 340x552 tại 1800/2128 (chatcard.py W,H=1020,1656 pad 39)
 - [x] Video motion ở hero: tự phát, chuyển cảnh mờ/phóng về hero, nút xem lại, nút bỏ qua, hỗ trợ reduced-motion và màn hẹp
 - [x] Bản video dọc 9:16 riêng cho điện thoại (`StudealPortrait`)
 - [x] Thay logo hiển thị (header/footer và demo), favicon trình duyệt và logo SEO bằng ảnh người dùng cung cấp.
@@ -34,6 +35,7 @@
 - [ ] Chạy lệnh đổi email 3 tài khoản demo trong database trên VM
 - [ ] Commit và push các thay đổi chưa commit
 - [ ] (Tùy chọn) Giới hạn số lần nhập sai OTP
+- [ ] Poster Canva: xác nhận lại MSSV của Trí (26122079) và Huy (26122027)
 - [ ] Thẻ mẫu ở hero vẫn hiện giá gạch 135.000đ / -59% (chưa bỏ, hỏi lại người dùng)
 - [ ] Sửa video thì render lại: `npx remotion render StudealPromo out/studeal-promo-hd.mp4 --codec=h264 --crf=16 --scale=1.5`, nén `-crf 23 -tune animation -movflags +faststart` vào `frontend/static/video/`, tăng `?v=`; bản dọc: `npx remotion render StudealPortrait out/portrait_raw.mp4 --crf=16` rồi nén giống vậy vào `studeal-promo-mobile.mp4`
 - [x] (2026-11-30) Chợ mẫu 66 tin / 7 danh mục / tin đã bán, ảnh đồ vật CC0, "Xem thêm", "Vừa bán gần đây"
