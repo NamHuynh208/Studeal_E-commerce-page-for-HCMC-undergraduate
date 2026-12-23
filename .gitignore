@@ -36,3 +36,4 @@ Desktop.ini
 *.tar.gz
 backend/node_modules/
 .env
+memory/
