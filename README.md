@@ -4,7 +4,7 @@
 
 A second-hand marketplace for university students in Ho Chi Minh City: textbooks, computers and study gear. The platform holds the payment until the buyer receives the item and charges a 2% fee.
 
-**Live demo:** https://studeal.namprojects.site (click *Vào chợ* to enter the market; demo accounts are built in). To look around without an account, open the [static demo](https://studeal.namprojects.site/demo/), which runs on sample data in your browser. The interface is in Vietnamese.
+**Live site:** https://studeal.namprojects.site (click *Vào chợ* to enter the market; demo accounts are built in). To look around without an account, open the [static demo](https://studeal.namprojects.site/demo/), which runs on sample data in your browser. The interface is in Vietnamese.
 
 ![Studeal home page](docs/home.png)
 
