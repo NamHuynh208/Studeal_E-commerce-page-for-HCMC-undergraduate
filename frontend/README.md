@@ -4,7 +4,7 @@ Source of the Studeal website, built with **Hugo** and no external theme. All la
 
 ## 1. Requirements
 
-- **Hugo Extended ≥ 0.146** (tested with Hugo 0.168 Extended on Windows 11)
+- **Hugo Extended ≥ 0.158** (tested with Hugo 0.168 Extended on Windows 11)
 - Node.js is not needed to build the site (only for the backend).
 
 Install Hugo on Windows:

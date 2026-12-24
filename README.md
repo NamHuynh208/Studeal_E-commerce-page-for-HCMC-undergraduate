@@ -27,7 +27,7 @@ A second-hand marketplace for university students in Ho Chi Minh City: textbooks
 
 ## Run locally
 
-Requires Node.js 18+ and Hugo Extended 0.146+.
+Requires Node.js 18+ and Hugo Extended 0.158+.
 
 ```bash
 cd frontend
