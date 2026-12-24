@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Studeal - Chợ mua bán giáo trình cũ và đồ dùng sinh viên các trường Đại học tại TP.HCM. Escrow an toàn, phí trung gian chỉ 2%." />
   <title>Studeal - Chợ đồ cũ sinh viên TP.HCM</title>
+  <!-- Demo không được gọi tới server: connect-src 'none' chặn cả khi demo-kit.js có sót. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'" />
   <link rel="icon" type="image/png" sizes="48x48" href="../images/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,8 +16,7 @@
 </head>
 <body>
   <!--
-    Đây là trang demo tĩnh phục vụ cùng cổng 3001 với API.
-    Khi build website Hugo, output sẽ ghi đè thư mục frontend/public này.
+    Trang demo tĩnh, chạy hoàn toàn trong trình duyệt trên dữ liệu mẫu (assets/demo-data.js), không gọi API thật.
   -->
 
   <header class="topbar">
@@ -202,8 +203,6 @@
         <p class="footer-note">Đồ án demo Node.js + Express + sql.js. Phí trung gian 2% mỗi giao dịch thành công.</p>
       </div>
       <div class="footer-links">
-        <a href="/api/health" target="_blank" rel="noopener">API Health</a>
-        <a href="/api/products" target="_blank" rel="noopener">API Sản phẩm</a>
         <a href="/quy-che/" target="_blank" rel="noopener">Quy chế hoạt động</a>
         <a href="/chinh-sach-du-lieu/" target="_blank" rel="noopener">Chính sách dữ liệu</a>
         <span>© 2026 Studeal</span>
@@ -220,6 +219,8 @@
 
   <div class="toast-stack" id="toastStack" aria-live="polite"></div>
 
-  <script src="assets/app.js?v=2412" defer></script>
+  <script src="assets/demo-kit.js?v=1" defer></script>
+  <script src="assets/demo-data.js?v=1" defer></script>
+  <script src="assets/app.js?v=2413" defer></script>
 </body>
 </html>

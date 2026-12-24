@@ -1,6 +1,6 @@
 /* =============================================================================
  * STUDEAL DEMO FRONTEND
- * Vanilla JS - gọi trực tiếp API cùng origin (http://localhost:3001)
+ * Vanilla JS - gọi /api/... như web thật, nhưng demo-kit.js + demo-data.js trả lời thay server
  * Luồng: đăng ký/đăng nhập OTP -> xác thực sinh viên -> đăng bán -> trả giá
  *        -> chấp nhận -> checkout escrow -> xác nhận nhận hàng -> giải ngân 98%
  * ========================================================================== */
@@ -9,7 +9,7 @@
   'use strict';
 
   const TOKEN_KEY = 'studeal_token';
-  const FALLBACK_IMG = 'https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80';
+  const FALLBACK_IMG = '/images/sp/kesach.jpg';
   const FALLBACK_ATTR = FALLBACK_IMG.replace(/&/g, '&amp;');
 
   const CATEGORY_OPTIONS = ['Giáo trình', 'Sách tham khảo', 'Điện tử', 'Đồ trọ', 'Dụng cụ học tập', 'Thời trang', 'Xe & Thể thao'];
@@ -434,9 +434,9 @@
 
       <p class="form-note" style="margin-top:14px;">
         Tài khoản demo (mật khẩu 123456):
-        <button type="button" class="link-btn" data-action="demo-login" data-email="nguyenvana@gmail.com">người mua</button> ·
-        <button type="button" class="link-btn" data-action="demo-login" data-email="xxxxxxxxxx@student.hcmus.edu.vn">SV KHTN</button> ·
-        <button type="button" class="link-btn" data-action="demo-login" data-email="xxxxxxxx@gm.uit.edu.vn">SV UIT</button>
+        <button type="button" class="link-btn" data-action="demo-login" data-email="nguoimua@example.com">người mua</button> ·
+        <button type="button" class="link-btn" data-action="demo-login" data-email="khtn@example.com">SV KHTN</button> ·
+        <button type="button" class="link-btn" data-action="demo-login" data-email="uit@example.com">SV UIT</button>
       </p>
     `, 'auth');
   }
@@ -458,8 +458,8 @@
       <div class="otp-wrap">
         <div class="otp-icon">✉️</div>
         <h2>Nhập mã OTP</h2>
-        <p>${esc(contextNote)} Mã 6 số đã được gửi tới <strong>${esc(data.email || data.account_email)}</strong>.
-           Mã có hiệu lực trong 5 phút.</p>
+        <p>${esc(contextNote)} Web thật gửi mã 6 số tới <strong>${esc(data.email || data.account_email)}</strong>.
+           Bản demo không gửi email, dùng mã hiện sẵn bên dưới.</p>
 
         ${data.debug_otp ? `
           <div class="demo-otp">
@@ -615,7 +615,7 @@
         </div>
         <button type="submit" class="btn btn-primary btn-block">Gửi OTP xác thực</button>
       </form>
-      <p class="form-note" style="margin-top:12px;">Ví dụ hợp lệ: sinhvien@student.hcmus.edu.vn, baotq@gm.uit.edu.vn, sv@st.ueh.edu.vn.</p>
+      <p class="form-note" style="margin-top:12px;">Ví dụ hợp lệ: sinhvien@student.hcmus.edu.vn, sinhvien@gm.uit.edu.vn, sv@st.ueh.edu.vn.</p>
     `, 'student');
   }
 
