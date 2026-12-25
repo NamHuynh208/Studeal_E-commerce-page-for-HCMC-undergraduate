@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{- $isAbout := false -}}
 {{- with .File }}{{ $isAbout = eq .BaseFileName "about" }}{{ end -}}
-{{- $demo := site.Params.demoURL | relURL -}}
+{{- $market := site.Params.marketURL | relURL -}}
 
 {{ if $isAbout }}
 <!-- ================= ABOUT HERO ================= -->
@@ -135,7 +135,7 @@
           Dọn kệ sách hôm nay, mở giá trị mới cho một bạn sinh viên khác. Chỉ mất 30 giây để xác thực email trường.
         </p>
         <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a href="{{ $demo }}" class="inline-flex w-full items-center justify-center gap-2 bg-white px-7 py-4 text-sm font-extrabold text-sky-700 shadow-xl transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">
+          <a href="{{ $market }}" class="inline-flex w-full items-center justify-center gap-2 bg-white px-7 py-4 text-sm font-extrabold text-sky-700 shadow-xl transition hover:-translate-y-0.5 hover:bg-sky-50 sm:w-auto">
             <i class="fa-solid fa-store text-xs"></i> Vào chợ ngay
           </a>
           <a href="mailto:{{ site.Params.email }}" class="inline-flex w-full items-center justify-center gap-2 border border-white/30 bg-white/10 px-6 py-4 text-sm font-bold text-white backdrop-blur transition hover:-translate-y-0.5 hover:bg-white/20 sm:w-auto">

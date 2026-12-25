@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $demo := site.Params.demoURL | relURL -}}
+{{- $market := site.Params.marketURL | relURL -}}
 <!-- Trang /cach-hoat-dong/: 4 bước, ví dụ đơn, escrow, xác thực, tuyến giao hàng (#routine, gộp từ /tuyen-giao-hang/) -->
 <section class="relative overflow-hidden">
   <div class="mx-auto max-w-5xl px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:px-8 lg:pb-20">
@@ -445,7 +445,7 @@
               </li>
             {{ end }}
           </ul>
-          <a href="{{ $demo }}" class="group mt-6 inline-flex w-full items-center justify-center gap-2 bg-emerald-600 px-5 py-3 text-xs font-extrabold text-white shadow-lg shadow-emerald-600/20 transition hover:bg-emerald-700">
+          <a href="{{ $market }}" class="group mt-6 inline-flex w-full items-center justify-center gap-2 bg-emerald-600 px-5 py-3 text-xs font-extrabold text-white shadow-lg shadow-emerald-600/20 transition hover:bg-emerald-700">
             Đặt giao tuyến KHTN
             <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-0.5"></i>
           </a>

@@ -47,7 +47,7 @@ npm start
 
 After rebuilding with Hugo, just reload the page on port 3001 (no backend restart needed unless `.env` changed).
 
-> The full demo market app (OTP login, listings, offers, checkout) is kept at **`/demo/`** through `static/demo/`. The Hugo home page is at `/`.
+> The market is at **`/cho/`**, the home page at `/`.
 
 ## 4. Structure
 

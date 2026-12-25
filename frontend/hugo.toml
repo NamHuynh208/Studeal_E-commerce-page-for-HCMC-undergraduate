@@ -18,7 +18,7 @@ timeZone = "Asia/Ho_Chi_Minh"
   email = "contact@studeal.namprojects.site"
   facebook = "https://www.facebook.com/studeal.vn"
   address = "227 Nguyễn Văn Cừ, Phường 4, Quận 5, TP. Hồ Chí Minh"
-  demoURL = "/demo/"
+  marketURL = "/cho/"
 
   [params.routine]
     cs1 = "227 Nguyễn Văn Cừ, Quận 5"
